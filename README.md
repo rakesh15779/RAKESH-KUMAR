@@ -38,6 +38,6 @@ I'm a B.Tech Computer Science graduate interested in Cloud Computing, DevOps, au
 
 ## 🤝 Connect With Me
 
-- GitHub:https://github.com/YOUR_USERNAME
-- LinkedIn:** YOUR_LINKEDIN_URL
-- Email:** YOUR_EMAIL_ADDRESS
+- GitHub:https://github.com/rakesh15779
+- LinkedIn:https://www.linkedin.com/feed/
+- Email:rakesh.cs779@gmail.com
